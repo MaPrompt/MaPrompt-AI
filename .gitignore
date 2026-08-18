@@ -1,0 +1,9 @@
+# Nothing here is generated, but keep the usual noise out.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+
+# Export bookkeeping — not part of the published collection.
+.index.json
